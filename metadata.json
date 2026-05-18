@@ -1,0 +1,6 @@
+{
+  "name": "World Era - God Simulator",
+  "description": "A real-time 2D pixel-art god-simulation sandbox. Watch civilizations rise, advance through eras, and influence the world with divine powers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["GAME_ENGINE", "SIMULATION"]
+}
